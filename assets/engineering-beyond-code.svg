@@ -17,7 +17,7 @@
 <text x="52" y="248" fill="#C4D6E7" font-size="21">Building reliable systems and meaningful products.</text>
 <path d="M52 279H628" stroke="#7BABC8" stroke-opacity=".25"/>
 <g font-size="16" fill="#D4E4F1"><circle cx="56" cy="309" r="3" fill="#85D6FF"/><text x="68" y="315">Mobile engineering</text><circle cx="320" cy="309" r="3" fill="#85D6FF"/><text x="332" y="315">Solution architecture</text><circle cx="56" cy="344" r="3" fill="#75DEDA"/><text x="68" y="350">AI agent engineering</text><circle cx="320" cy="344" r="3" fill="#75DEDA"/><text x="332" y="350">Technical project management</text></g>
-<g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#A7C0D5"><text x="716" y="58">SYSTEMS / PRODUCT / DELIVERY</text><text x="716" y="361">DESIGN  ·  BUILD  ·  VERIFY</text></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#A7C0D5"><text x="716" y="34">SYSTEMS / PRODUCT / DELIVERY</text><text x="716" y="390">DESIGN  ·  BUILD  ·  VERIFY</text></g>
 </g>
 <g stroke-linejoin="round">
 <path d="M756 291L943 204 1129 291 943 374Z" fill="#0B1C30" stroke="#3D6688" stroke-width="1.2" opacity=".65"/>
